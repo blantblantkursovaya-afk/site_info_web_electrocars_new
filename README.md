@@ -14,7 +14,7 @@
 
 | Что | Ссылка |
 |---|---|
-| Сайт (GitHub Pages) | https://blantblantkursovaya-afk.github.io/site_info_web_electrocars/ |
+| Сайт (GitHub Pages) | https://blantblantkursovaya-afk.github.io/site_info_web_electrocars_new/ |
 | Набор данных (Kaggle) | https://www.kaggle.com/datasets/padmapiyush/global-electric-vehicle-dataset-2023 |
 | Первоисточник (МЭА) | https://www.iea.org/data-and-statistics/data-tools/global-ev-data-explorer |
 | Приложения к пояснительной записке | https://github.com/blantblantkursovaya-afk/site_info_web_electrocars/tree/main/appendices |
